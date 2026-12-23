@@ -75,6 +75,7 @@ mod signature;
 mod snooze;
 mod tasks;
 mod unread_badge;
+mod vault;
 mod native_push;
 mod push_images;
 mod push_text;

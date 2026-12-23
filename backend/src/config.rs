@@ -152,6 +152,15 @@ pub struct AppConfig {
     #[serde(default)]
     pub session_persist: bool,
 
+    /// Password-derived archive encryption (docs/archive-encryption.md). When
+    /// true, users get a vault at first sign-in and their data keys are
+    /// unlocked at login and locked at the last sign-out; data is only
+    /// readable while unlocked. Nothing is encrypted with the keys yet — this
+    /// flag gates the vault lifecycle while the later phases land. Default:
+    /// false.
+    #[serde(default)]
+    pub archive_encryption: bool,
+
     /// Google OAuth client for calendars (see the README). All three must be
     /// set to offer "Connect Google account".
     #[serde(default)]
